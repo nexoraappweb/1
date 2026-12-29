@@ -1,0 +1,77 @@
+dialog[data-p]{position:fixed;inset:0;margin:0 auto;padding:0;border:0;width:100%;max-width:480px;height:100%;height:100dvh;max-height:none;overflow:hidden;color:#efe9de;font-family:Outfit,sans-serif;background:linear-gradient(hsl(var(--h) 50% 29%),hsl(var(--h) 45% 20%) 30%,#181614 66%)}
+dialog[data-p] button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+dialog[data-p] :focus-visible{outline:2px solid #bfa6f0}
+dialog[data-p] svg.i{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+dialog[data-p] svg.i.f{fill:currentColor}
+dialog[data-p] .np{height:100%;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:calc(env(safe-area-inset-top) + 12px) 22px calc(env(safe-area-inset-bottom) + 14px)}
+dialog[data-p] .np header{display:flex;justify-content:space-between;align-items:center;color:#c9bdb6}
+dialog[data-p] .np>.cv{width:min(100%,50dvh);aspect-ratio:1;height:auto;align-self:center;border-radius:22px;background-size:cover;box-shadow:0 18px 40px #0007}
+dialog[data-p] .ti{display:flex;align-items:center;gap:22px}
+dialog[data-p] .ti div{flex:1;min-width:0}
+dialog[data-p] h2{margin:0;font-size:1.5rem}
+dialog[data-p] .np h2{font-size:1.7rem}
+dialog[data-p] p,dialog[data-p] small,dialog[data-p] em{color:#c4bcb0;margin:2px 0;font-style:normal}
+dialog[data-p] small{display:block;font-size:.85rem}
+dialog[data-p] .ti .on{color:#bfa6f0}
+dialog[data-p] .ti .on svg{fill:currentColor}
+dialog[data-p] .ti .plus{width:30px;height:30px;border-radius:50%;background:#fff;color:#181614}
+dialog[data-p] input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:24px;margin:0;background:linear-gradient(90deg,var(--c,#bfa6f0) var(--p,0%),#45413d 0) center/100% 6px no-repeat}
+dialog[data-p] input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#efe9de}
+dialog[data-p] input.seek[type=range]{--c:#efe9de;height:14px;border-radius:9px;background-size:100% 100%}
+dialog[data-p] input.seek[type=range]::-webkit-slider-thumb{width:2px;height:14px;background:transparent}
+dialog[data-p] .pos,dialog[data-p] .mini{display:grid;grid-template-columns:1fr auto;row-gap:6px;font-size:.85rem;color:#c4bcb0}
+dialog[data-p] .pos input{grid-column:1/-1}
+dialog[data-p] .t1{justify-self:end}
+dialog[data-p] .ctl,dialog[data-p] .np nav{display:flex;justify-content:space-between;align-items:center;padding:0 10px}
+dialog[data-p] .np nav{position:static;z-index:auto;background:none;border:0;transform:none;width:auto}
+dialog[data-p] .np nav button{flex-direction:column;gap:5px;width:70px;font-size:.85rem;color:#c4bcb0}
+dialog[data-p] .ctl .on{color:#bfa6f0}
+dialog[data-p] .pp{width:76px;height:76px;border-radius:50%;background:#bfa6f0;color:#181614}
+dialog[data-p] .veil{position:absolute;inset:0;background:#0007}
+dialog[data-p] .sheet{position:absolute;left:0;right:0;bottom:0;max-height:88%;display:flex;flex-direction:column;gap:14px;padding:10px 22px calc(env(safe-area-inset-bottom) + 14px);border-radius:32px 32px 0 0;background:#1c1a18;border-top:1px solid #ffffff22}
+dialog[data-p] .son,dialog[data-p] .txt,dialog[data-p] .file{height:88%}
+dialog[data-p] .txt{background:hsl(var(--h) 50% 14%);height:94%}
+dialog[data-p] .grip{align-self:center;width:42px;height:5px;border-radius:5px;background:#ffffff33}
+dialog[data-p] .sheet header{display:flex;align-items:center;gap:24px}
+dialog[data-p] .sheet header h2{flex:1;font-size:1.25rem}
+dialog[data-p] .sb{flex:1;overflow-y:auto;overscroll-behavior:contain}
+dialog[data-p] .plus .sb>*,dialog[data-p] .sheet.plus .sb a{display:flex;justify-content:flex-start;gap:18px;width:100%;padding:13px 0;color:inherit;text-decoration:none;font-size:1.1rem}
+dialog[data-p] .tabs{display:flex;gap:28px;align-items:center}
+dialog[data-p] .tabs button{padding:8px 0;border-bottom:3px solid transparent;color:#c4bcb0}
+dialog[data-p] .tabs .on{color:#efe9de;border-color:#efe9de}
+dialog[data-p] .sw{width:56px;height:32px;border-radius:20px;background:#45413d;justify-content:flex-start;padding:4px;margin-left:auto;border:0}
+dialog[data-p] .sw::after{content:"";width:24px;height:24px;border-radius:50%;background:#181614}
+dialog[data-p] .sw.on{background:#bfa6f0;justify-content:flex-end}
+dialog[data-p] .pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+dialog[data-p] .pills button{padding:12px 16px;border-radius:16px;background:#2a2725}
+dialog[data-p] .pills .on{background:#bfa6f0;color:#181614}
+dialog[data-p] .rg{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 0}
+dialog[data-p] .rg input{grid-column:1/-1}
+dialog[data-p] .dj{display:flex;align-items:center;border-top:1px solid #ffffff1a;padding-top:14px}
+dialog[data-p] .seg,dialog[data-p] .two{display:flex;gap:6px}
+dialog[data-p] .seg{background:#ffffff10;border-radius:40px;padding:4px}
+dialog[data-p] .seg button,dialog[data-p] .two button{flex:1;padding:13px;border-radius:40px}
+dialog[data-p] .two button{background:#2a2725}
+dialog[data-p] .seg .on{background:#bfa6f0;color:#181614}
+dialog[data-p] .two .on{color:#bfa6f0}
+dialog[data-p] .li{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:18px}
+dialog[data-p] .li.now{background:#ffffff12}
+dialog[data-p] .li .t{flex:1;justify-content:flex-start;gap:14px;min-width:0}
+dialog[data-p] .li .cv{width:50px;height:50px;border-radius:9px;flex:none;background-size:cover}
+dialog[data-p] .lyr p{font-size:1.6rem;font-weight:600;line-height:1.25;margin:0 0 20px;opacity:.5}
+dialog[data-p] .lyr p.on{opacity:1;color:#efe9de}
+dialog[data-p] .mini{grid-template-columns:1fr auto auto;column-gap:10px;align-items:center}
+dialog[data-p] .mini input{grid-column:1/3}
+dialog[data-p] .mini .pp{width:52px;height:52px;grid-column:3;grid-row:1/3}
+dialog[data-p] .lyr p[data-at=""]{opacity:.85}
+dialog[data-p] .add .sb>*{display:flex;justify-content:flex-start;gap:18px;width:100%;padding:13px 0}
+dialog[data-p] .new input{flex:1;min-width:0;font:inherit;color:inherit;background:#2a2725;border:0;border-radius:16px;padding:12px}
+dialog[data-p] .new button{background:#bfa6f0;color:#181614;border-radius:16px;padding:12px 18px}
+dialog[data-p] .toast{position:absolute;left:22px;right:22px;top:calc(env(safe-area-inset-top) + 60px);padding:12px 16px;border-radius:16px;background:#efe9de;color:#181614;text-align:center}
+dialog[data-p] .rg:has([data-r_^=e]){grid-template-columns:76px 1fr 64px;gap:8px}
+dialog[data-p] .rg:has([data-r_^=e]) input{grid-column:2;grid-row:1}
+dialog[data-p] .rg:has([data-r_^=e]) b{grid-column:3;grid-row:1;justify-self:end;font-weight:400;color:#c4bcb0}
+dialog[data-p] .sb h4{color:#c4bcb0;font-weight:500;margin:12px 0 4px}
+dialog[data-p] .pills{gap:7px}
+dialog[data-p] .pills button{padding:11px 13px;font-size:15px}
+dialog[data-p] .tabs button.sw{border:0;padding:4px}

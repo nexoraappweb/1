@@ -1,0 +1,21 @@
+*{box-sizing:border-box;margin:0}body{background:var(--bg,#161413);color:#f1ebdd;font:300 1rem/1.55 Outfit,system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}p,small{color:#a59f94}small{display:block}h3{font-weight:600}
+header{position:fixed;z-index:9;top:calc(8px + env(safe-area-inset-top,0px));left:12px;right:12px;max-width:640px;margin:auto;display:flex;gap:8px;align-items:center;padding:8px 8px 8px 18px;border-radius:99px;background:#24211ff2}
+.br{margin-right:auto;display:flex;gap:8px;align-items:center;font-weight:600}.br img{width:30px;height:30px;object-fit:contain}.cn{background:#ffffff14;border-radius:99px;padding:8px 14px}.mb{padding:6px 10px}
+nav{position:absolute;right:0;top:110%;display:none;gap:12px;background:#24211f;border-radius:20px;padding:18px 22px}nav.open{display:grid}
+.sh{display:block;position:sticky;padding:44px max(20px,calc(50% - 320px));background:var(--bg,#161413);border-radius:28px 28px 0 0;box-shadow:0 -16px 40px #0008}
+.sh:nth-child(even){background:color-mix(in srgb,var(--bg,#161413),#fff 4%)}.sh:first-child{padding-top:100px;border-radius:0}
+h1{font-size:clamp(2.7rem,12vw,4.4rem);line-height:1;letter-spacing:-.04em;font-weight:600;margin:16px 0}h1 span{display:inline-block;animation:up .7s calc(var(--i)*80ms) both}h2{font-size:2.1rem;line-height:1.1;letter-spacing:-.03em;font-weight:600;margin-bottom:12px}
+.cta{display:inline-block;margin:22px 16px 0 0;background:var(--acc);color:#141211;border-radius:99px;padding:14px 26px;font-weight:600}.alt{text-decoration:underline}
+.ph{position:relative;width:280px;height:540px;margin:36px auto 0;border-radius:46px;border:7px solid #08080a;box-shadow:0 0 0 2px #6d675f,0 30px 50px #000a;background:#1d1b19;overflow:hidden}
+.sc{position:absolute;inset:0;padding:44px 16px;display:flex;flex-direction:column;gap:10px;visibility:hidden;opacity:0;transform:translateX(50px);transition:.45s}.sc.on{visibility:visible;opacity:1;transform:none}.sc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sc div,.tap{text-align:left;background:#ffffff0f;border-radius:14px;padding:13px}.tap{animation:ring 1.4s infinite}
+@keyframes ring{from{box-shadow:0 0 0 2px var(--acc),0 0 0 2px var(--acc)}to{box-shadow:0 0 0 2px var(--acc),0 0 0 13px #0000}}@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.toc,.it,.sv,.tr,.nx,details{display:block;border-top:1px solid #ffffff1a;padding:13px 0}.st{display:flex;gap:18px}.st>b{font-size:2rem;color:var(--acc);padding-top:8px}.st .it{flex:1}summary{cursor:pointer}.big{display:block;font-size:6rem;line-height:1.1}
+.lg{width:44px;height:44px;border-radius:50%;object-fit:contain;display:grid;place-items:center;background:#ffffff14;font-style:normal;font-weight:600}.sv{display:flex;gap:12px;align-items:center}.sv span{margin-right:auto}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}.pick button{padding:3px;border-radius:50%;border:2px solid #0000}.pick .on{border-color:var(--acc)}.tr{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:10px;font-size:.92rem}.tr i{font-style:normal;color:#a59f94}
+.ly{margin-top:18px;border-radius:24px;padding:18px;background:color-mix(in srgb,var(--acc),var(--bg,#161413) 82%)}.ls{position:relative;height:260px;overflow:auto}.ls button{display:block;text-align:left;font-size:1.45rem;font-weight:600;line-height:1.25;padding:8px 0;opacity:.35;transition:opacity .3s}.ls .on{opacity:1}
+.ctl{display:flex;gap:10px;align-items:center;margin-top:10px}.ctl input{flex:1;accent-color:var(--acc)}.play{width:44px;height:44px;border-radius:50%;background:#f1ebdd;color:#141211}
+.photo{max-width:100%;border-radius:20px;margin:16px 0}.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-bottom:24px}.cols a{padding:8px 0}
+.art{display:flex;align-items:flex-end;gap:4px;height:180px;margin-top:24px}.art i{flex:1;height:var(--h);border-radius:9px;background:linear-gradient(var(--acc),#0000);transform-origin:bottom;animation:eq 2.4s var(--d) infinite alternate ease-in-out}.art img{width:100%;height:100%;object-fit:cover;border-radius:20px}@keyframes eq{to{transform:scaleY(.35)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

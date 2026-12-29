@@ -1,0 +1,10 @@
+const LB={onb:'Écrans de bienvenue',s1:'Écran 1 : accueil',s2:'Écran 2 : compte',s3:'Écran 3 : goûts',s4:'Écran 4 : profil',covers:'Pochettes flottantes',genres:'Genres (séparés par des virgules)',site:'Marque, couleurs et bas de page',services:'Services et logos',list:'Les 5 pages',name:'Nom',logo:'Logo (fichier officiel)',art:'Image de bas de page',img:'Photo (remplace le contenu)',acc:'Couleur d’accent',bg:'Couleur de fond',date:'Date de mise à jour',legal:'Mention des marques',nav:'Nom dans le menu',h1:'Grand titre',intro:'Introduction',cta:'Bouton',alt:'Lien secondaire',phone:'Écrans du téléphone',blocks:'Sections',h:'Titre',p:'Texte',items:'Éléments',rows:'Lignes (* = zone à toucher)',vals:'Réponses (une ligne par critère)',crit:'Critères (un par ligne)',us:'Tes réponses (une par ligne)',etat:'État de l’import',lines:'Paroles (un vers par ligne)',song:'Titre du morceau',n:'Grand chiffre'};
+function edit(o,k,path=k){const v=o[k],label=LB[k]||k;
+ if(typeof v!='string'){const arr=Array.isArray(v),fixed=k=='list'||o===D.pages.list;
+  return el('details',{open:!!OPEN[path],ontoggle(){OPEN[path]=this.open}},el('summary',{textContent:isNaN(k)?label:v.name||v.nav||v.h||'Élément '+(+k+1)}),
+   ...Object.keys(v).filter(x=>x!='file'&&x!='type').map(x=>edit(v,x,path+'.'+x)),
+   ...(arr&&!fixed&&v.length?[btn('+ Ajouter',()=>{v.push(structuredClone(v.at(-1)));changed();render()})]:[]),
+   ...(Array.isArray(o)&&!fixed&&o.length>1?[btn('Supprimer',()=>{if(confirm('Supprimer ?')){o.splice(k,1);changed();render()}})]:[]))}
+ if(['logo','art','img'].includes(k)){const i=el('input',{type:'file',accept:'image/*'});i.onchange=run(async()=>{o[k]=(await importFile(i.files[0],k=='logo'?'Logos':'Photos')).url;lib=await S.media();changed();await render()});
+  return el('div',{},el('label',{},label,i),...(v?[el('img',{src:v,className:'thumb'}),btn('Retirer',()=>{o[k]='';changed();render()})]:[]))}
+ const i=el(/^(rows|vals|crit|us|lines|p|intro|legal)$/.test(k)?'textarea':'input');if(k=='acc'||k=='bg')i.type='color';i.value=v;i.oninput=()=>{o[k]=i.value;changed()};return el('label',{},label,i)}
